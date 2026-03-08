@@ -1,0 +1,244 @@
+{
+  "source": "official_tw_user_curated_fallback",
+  "sourceStatus": "fallback",
+  "fetchedAt": "2026-03-08T00:00:00.000Z",
+  "versionLabel": "3.1 下半",
+  "banners": [
+    {
+      "bannerId": "limited_character_luuk_herssen",
+      "bannerType": "limited_character",
+      "name": "逾此長冬",
+      "startAt": "2026-02-26T10:00:00.000Z",
+      "endAt": "2026-03-18T11:59:00.000Z",
+      "featuredFiveStars": [
+        {
+          "id": "char_luuk_herssen",
+          "name": "陸·赫斯",
+          "displayName": "陸·赫斯",
+          "rarity": 5,
+          "itemType": "character",
+          "cardAssetPath": "assets/cards/char_luuk_herssen.png",
+          "iconAssetPath": "assets/cards/Resonator_%3F%3F%3F%3F.webp"
+        }
+      ],
+      "featuredFourStars": [
+        {
+          "id": "char_sanhua",
+          "name": "散華",
+          "displayName": "散華",
+          "rarity": 4,
+          "itemType": "character",
+          "cardAssetPath": "assets/cards/char_sanhua.png",
+          "iconAssetPath": "assets/cards/T_IconRoleHead256_7_UI.png"
+        },
+        {
+          "id": "char_dengdeng",
+          "name": "燈燈",
+          "displayName": "燈燈",
+          "rarity": 4,
+          "itemType": "character",
+          "cardAssetPath": "assets/cards/char_dengdeng.png",
+          "iconAssetPath": "assets/cards/T_IconRoleHead256_30_UI.png"
+        },
+        {
+          "id": "char_yuanwu",
+          "name": "淵武",
+          "displayName": "淵武",
+          "rarity": 4,
+          "itemType": "character",
+          "cardAssetPath": "assets/cards/char_yuanwu.png",
+          "iconAssetPath": "assets/cards/T_IconRoleHead256_15_UI.png"
+        }
+      ],
+      "pityRules": {
+        "hardPity5": 80,
+        "hardPity4": 10,
+        "baseRate5": 0.008,
+        "baseRate4": 0.06,
+        "featured5GuaranteeMode": "5050_then_guarantee",
+        "featured4GuaranteeMode": "featured_on_next_miss",
+        "pitySharedGroup": "limited_character_3_1_p2"
+      },
+      "media": {
+        "localAnimationProfileId": "featured_character"
+      }
+    },
+    {
+      "bannerId": "limited_character_galbrena",
+      "bannerType": "limited_character",
+      "name": "於灰燼中",
+      "startAt": "2026-02-26T10:00:00.000Z",
+      "endAt": "2026-03-18T11:59:00.000Z",
+      "featuredFiveStars": [
+        {
+          "id": "char_galbrena",
+          "name": "嘉貝莉娜",
+          "displayName": "嘉貝莉娜",
+          "rarity": 5,
+          "itemType": "character",
+          "cardAssetPath": "assets/cards/char_galbrena.png",
+          "iconAssetPath": "assets/cards/Resonator_%3F%3F%3F%3F (1).webp"
+        }
+      ],
+      "featuredFourStars": [
+        {
+          "id": "char_sanhua",
+          "name": "散華",
+          "displayName": "散華",
+          "rarity": 4,
+          "itemType": "character",
+          "cardAssetPath": "assets/cards/char_sanhua.png",
+          "iconAssetPath": "assets/cards/T_IconRoleHead256_7_UI.png"
+        },
+        {
+          "id": "char_dengdeng",
+          "name": "燈燈",
+          "displayName": "燈燈",
+          "rarity": 4,
+          "itemType": "character",
+          "cardAssetPath": "assets/cards/char_dengdeng.png",
+          "iconAssetPath": "assets/cards/T_IconRoleHead256_30_UI.png"
+        },
+        {
+          "id": "char_yuanwu",
+          "name": "淵武",
+          "displayName": "淵武",
+          "rarity": 4,
+          "itemType": "character",
+          "cardAssetPath": "assets/cards/char_yuanwu.png",
+          "iconAssetPath": "assets/cards/T_IconRoleHead256_15_UI.png"
+        }
+      ],
+      "pityRules": {
+        "hardPity5": 80,
+        "hardPity4": 10,
+        "baseRate5": 0.008,
+        "baseRate4": 0.06,
+        "featured5GuaranteeMode": "5050_then_guarantee",
+        "featured4GuaranteeMode": "featured_on_next_miss",
+        "pitySharedGroup": "limited_character_3_1_p2"
+      },
+      "media": {
+        "localAnimationProfileId": "featured_character"
+      }
+    },
+    {
+      "bannerId": "limited_weapon_daybreakers_spine",
+      "bannerType": "limited_weapon",
+      "name": "白晝之脊",
+      "startAt": "2026-02-26T10:00:00.000Z",
+      "endAt": "2026-03-18T11:59:00.000Z",
+      "featuredFiveStars": [
+        {
+          "id": "weapon_daybreakers_spine",
+          "name": "白晝之脊",
+          "displayName": "白晝之脊",
+          "rarity": 5,
+          "itemType": "weapon",
+          "cardAssetPath": "assets/cards/weapon_daybreakers_spine.png",
+          "iconAssetPath": "assets/cards/T_IconWeapon_21040056_UI.png"
+        }
+      ],
+      "featuredFourStars": [
+        {
+          "id": "weapon_havoc",
+          "name": "駭行",
+          "displayName": "駭行",
+          "rarity": 4,
+          "itemType": "weapon",
+          "cardAssetPath": "assets/cards/weapon_havoc.png",
+          "iconAssetPath": "assets/cards/T_IconWeapon21040064_UI.png"
+        },
+        {
+          "id": "weapon_jinzhou_keeper",
+          "name": "今州守望",
+          "displayName": "今州守望",
+          "rarity": 4,
+          "itemType": "weapon",
+          "cardAssetPath": "assets/cards/weapon_jinzhou_keeper.png",
+          "iconAssetPath": "assets/cards/T_IconWeapon21050044_UI.png"
+        },
+        {
+          "id": "weapon_overture",
+          "name": "行進序曲",
+          "displayName": "行進序曲",
+          "rarity": 4,
+          "itemType": "weapon",
+          "cardAssetPath": "assets/cards/weapon_overture.png",
+          "iconAssetPath": "assets/cards/T_IconWeapon21020024_UI.png"
+        }
+      ],
+      "pityRules": {
+        "hardPity5": 80,
+        "hardPity4": 10,
+        "baseRate5": 0.008,
+        "baseRate4": 0.06,
+        "featured5GuaranteeMode": "always_featured",
+        "featured4GuaranteeMode": "featured_on_next_miss",
+        "pitySharedGroup": "limited_weapon_3_1_p2"
+      },
+      "media": {
+        "localAnimationProfileId": "weapon_gold"
+      }
+    },
+    {
+      "bannerId": "limited_weapon_lux_umbra",
+      "bannerType": "limited_weapon",
+      "name": "光影雙生",
+      "startAt": "2026-02-26T10:00:00.000Z",
+      "endAt": "2026-03-18T11:59:00.000Z",
+      "featuredFiveStars": [
+        {
+          "id": "weapon_lux_umbra",
+          "name": "光影雙生",
+          "displayName": "光影雙生",
+          "rarity": 5,
+          "itemType": "weapon",
+          "cardAssetPath": "assets/cards/639702736_842145235513818_8260589487502783053_n.jpg",
+          "iconAssetPath": "assets/cards/T_IconWeapon21030036_UI.png"
+        }
+      ],
+      "featuredFourStars": [
+        {
+          "id": "weapon_havoc",
+          "name": "駭行",
+          "displayName": "駭行",
+          "rarity": 4,
+          "itemType": "weapon",
+          "cardAssetPath": "assets/cards/weapon_havoc.png",
+          "iconAssetPath": "assets/cards/T_IconWeapon21040064_UI.png"
+        },
+        {
+          "id": "weapon_jinzhou_keeper",
+          "name": "今州守望",
+          "displayName": "今州守望",
+          "rarity": 4,
+          "itemType": "weapon",
+          "cardAssetPath": "assets/cards/weapon_jinzhou_keeper.png",
+          "iconAssetPath": "assets/cards/T_IconWeapon21050044_UI.png"
+        },
+        {
+          "id": "weapon_overture",
+          "name": "行進序曲",
+          "displayName": "行進序曲",
+          "rarity": 4,
+          "itemType": "weapon",
+          "cardAssetPath": "assets/cards/weapon_overture.png",
+          "iconAssetPath": "assets/cards/T_IconWeapon21020024_UI.png"
+        }
+      ],
+      "pityRules": {
+        "hardPity5": 80,
+        "hardPity4": 10,
+        "baseRate5": 0.008,
+        "baseRate4": 0.06,
+        "featured5GuaranteeMode": "always_featured",
+        "featured4GuaranteeMode": "featured_on_next_miss",
+        "pitySharedGroup": "limited_weapon_3_1_p2"
+      },
+      "media": {
+        "localAnimationProfileId": "weapon_gold"
+      }
+    }
+  ]
+}
